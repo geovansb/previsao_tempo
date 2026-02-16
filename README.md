@@ -4,7 +4,7 @@ Projeto Python pequeno para mapear `weather_code` do Open-Meteo/WMO para descric
 
 ## Requisitos
 
-- Python 3.10+
+- Python 3.13+
 
 ## Instalar (modo desenvolvimento)
 
